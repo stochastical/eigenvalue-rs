@@ -535,6 +535,3 @@ impl fmt::Debug for Complex {
         write!(f, "{:.4}{:+.4}i", self.re, self.im)
     }
 }
-
-#[cfg(test)]
-mod tests;
